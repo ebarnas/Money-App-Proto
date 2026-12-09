@@ -93,35 +93,14 @@ input:focus {
 }
 
 .avatar {
-  width: 82px;
-  height: 82px;
-  position: relative;
-  overflow: hidden;
+  width: 100px;
+  height: 100px;
+  display: block;
+  justify-self: center;
+  object-fit: cover;
   border: 1px solid #333;
-  border-radius: 50%;
-  background: #fff;
-}
-
-.avatar-head {
-  position: absolute;
-  top: 10px;
-  left: 50%;
-  width: 27px;
-  height: 27px;
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: #ddd;
-}
-
-.avatar-body {
-  position: absolute;
-  left: 50%;
-  bottom: -9px;
-  width: 58px;
-  height: 45px;
-  transform: translateX(-50%);
-  border-radius: 50% 50% 0 0;
-  background: #ddd;
+  border-radius: 18px;
+  background: #2f741c;
 }
 
 .pill-button {
@@ -583,8 +562,6 @@ input:focus {
 .night-mode .projection-row { border-bottom-color: #536071; }
 .night-mode .projection-row:last-child { border-bottom: 0; }
 .night-mode .avatar { background: #354256; border-color: #8995a6; }
-.night-mode .avatar-head,
-.night-mode .avatar-body { background: #aeb8c7; }
 .night-mode .allocation-heading strong { color: #79e27d; }
 .night-mode .allocation-heading .over,
 .night-mode .error,

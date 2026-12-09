@@ -29,10 +29,11 @@ function HomeIcon() {
 
 function Avatar() {
   return (
-    <div className="avatar" aria-hidden="true">
-      <span className="avatar-head" />
-      <span className="avatar-body" />
-    </div>
+    <img
+      className="avatar"
+      src="/simple-logo.webp"
+      alt="$imple app logo"
+    />
   )
 }
 
