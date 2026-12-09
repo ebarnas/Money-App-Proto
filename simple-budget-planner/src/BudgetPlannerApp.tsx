@@ -264,8 +264,8 @@ export default function BudgetPlannerApp() {
 
       {screen === "menu" && (
         <div className="menu-screen">
-          <h1>Budget Planner</h1>
-          <p>Choose where you would like to go.</p>
+          <h1>$imple Budget Planner</h1>
+          <p>Check on your budget plans!</p>
           <nav aria-label="Budget planner sections">
             <button onClick={() => setScreen("profile")}>Profile</button>
             <button onClick={() => setScreen("budget")}>Budget</button>
